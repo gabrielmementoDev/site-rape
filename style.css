@@ -1,0 +1,55 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0f172a;
+color: white;
+text-align: center;
+}
+
+
+header {
+padding: 60px 20px;
+}
+
+
+.produtos {
+display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+padding: 20px;
+}
+
+
+.produto {
+background: #1e293b;
+padding: 20px;
+border-radius: 16px;
+width: 250px;
+box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+
+button {
+background: #22c55e;
+border: none;
+padding: 10px 20px;
+border-radius: 8px;
+color: white;
+cursor: pointer;
+}
+
+
+button:hover {
+background: #16a34a;
+} 
+@media (max-width: 600px) {
+header h1 {
+font-size: 28px;
+}
+
+
+.produto {
+width: 90%;
+}
+}
